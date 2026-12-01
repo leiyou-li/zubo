@@ -28,8 +28,10 @@ import urllib.request
 REPO = os.path.dirname(os.path.abspath(__file__))
 DIST = os.path.join(REPO, "dist")
 
-# ============ 可编辑：直播源清单（每行一个，# 注释）============
+# ============ 可编辑：直播源清单（URL 或仓库内相对路径，# 注释）============
 SOURCES = [
+    # ★ 地方台大全（31 省，仓库内置，随构建一起探活）
+    "sources/local.m3u",
     # 范明明 IPv6 源（稳定，日常更新）
     "https://live.fanmingming.com/tv/m3u/ipv6.m3u",
     # APTV 聚合
@@ -48,6 +50,10 @@ SKIP_PROBE = os.environ.get("SKIP_PROBE", "").lower() in ("1", "true", "yes")
 # ============ 抓取 ============
 
 def fetch(url, timeout=20, retries=2):
+    # 本地文件源（相对仓库根目录）
+    if not url.startswith(("http://", "https://")):
+        p = os.path.join(REPO, url)
+        return io.open(p, encoding="utf-8", errors="ignore").read() if os.path.isfile(p) else ""
     last = None
     for i in range(retries + 1):
         try:
@@ -67,7 +73,8 @@ def parse_source(text, default_group="其他"):
     if not text:
         return out
     lines = [l.strip() for l in text.splitlines() if l.strip()]
-    if "#EXTM3U" in "\n".join(lines[:3]):
+    # 按「有没有 EXTINF 行」识别格式（#genre# 分组的 txt 即使带 #EXTM3U 头也按 txt 解析）
+    if any(l.startswith("#EXTINF") for l in lines):
         group, name = default_group, None
         for line in lines:
             if line.startswith("#EXTINF"):
@@ -150,11 +157,25 @@ def probe_all(urls):
 
 # ============ 主流程 ============
 
+# 省份分组名 -> zip 里 Unicast/<拼音> 目录
+PROV_PY = {
+    "安徽": "anhui", "北京": "beijing", "重庆": "chongqing", "福建": "fujian",
+    "甘肃": "gansu", "广东": "guangdong", "广西": "guangxi", "贵州": "guizhou",
+    "海南": "hainan", "河北": "hebei", "黑龙江": "heilongjiang", "河南": "henan",
+    "湖北": "hubei", "湖南": "hunan", "江苏": "jiangsu", "江西": "jiangxi",
+    "吉林": "jilin", "辽宁": "liaoning", "内蒙古": "neimenggu", "宁夏": "ningxia",
+    "青海": "qinghai", "陕西": "shaanxi", "山东": "shandong", "上海": "shanghai",
+    "山西": "shanxi", "四川": "sichuan", "天津": "tianjin", "新疆": "xinjiang",
+    "西藏": "xizang", "云南": "yunnan", "浙江": "zhejiang", "港澳台": "gangao",
+}
+CN_GROUP = re.compile(r"^(" + "|".join(PROV_PY) + ")$")
+
 def main():
     t0 = time.time()
 
-    # 1. 抓源建池：norm_name -> [url]
+    # 1. 抓源建池：norm_name -> [url]；同时记 url -> 原始分组（用于 m3u 分组与按省归档）
     pool = {}
+    group_of = {}
     total_raw = 0
     for src in SOURCES:
         print(f"抓取: {src}")
@@ -168,6 +189,7 @@ def main():
             lst = pool.setdefault(norm(n), [])
             if u not in lst:
                 lst.append(u)
+                group_of[u] = g
     print(f"原始条目 {total_raw}，归一化后 {len(pool)} 个频道")
     if not pool:
         print("!! 一个源都没抓到，退出"); sys.exit(1)
@@ -180,25 +202,20 @@ def main():
         """频道 -> 前 N 条活口"""
         return [u for u in pool.get(norm(name), []) if u in alive][:PER_CHANNEL_MAX]
 
-    # 3. 填模板 Unicast/<省>/<isp>.txt + 原样保留 Multicast
+    # 3. 填模板 Unicast/<省>/<isp>.txt + 原样保留 Multicast（全部在内存里攒，直接进 zip）
     os.makedirs(DIST, exist_ok=True)
-    pack_root = os.path.join(DIST, "pack")
-    if os.path.isdir(pack_root):
-        import shutil; shutil.rmtree(pack_root)
+    zip_files = {}   # zip 内路径 -> 文本内容
     filled = kept = 0
     for sub in ("Unicast", "Multicast"):
         src_root = os.path.join(REPO, sub)
         if not os.path.isdir(src_root):
             continue
         for dirpath, _, files in os.walk(src_root):
-            rel = os.path.relpath(dirpath, REPO)
-            dst_dir = os.path.join(pack_root, rel)
-            os.makedirs(dst_dir, exist_ok=True)
             for fn in files:
                 if not fn.endswith(".txt"):
                     continue
                 src = os.path.join(dirpath, fn)
-                dst = os.path.join(dst_dir, fn)
+                rel = os.path.relpath(src, REPO).replace("\\", "/")
                 lines_out = []
                 for line in io.open(src, encoding="utf-8", errors="ignore").read().splitlines():
                     s = line.rstrip()
@@ -212,33 +229,55 @@ def main():
                         kept += min(len(urls), 3)
                     else:
                         lines_out.append(f"{name},")
-                io.open(dst, "w", encoding="utf-8").write("\n".join(lines_out) + "\n")
+                zip_files[rel] = "\n".join(lines_out) + "\n"
     print(f"模板填址：填上 {filled} 行")
 
-    # 4. 聚合 m3u（按模板分组优先，剩下的源按自带分组）
+    # 3.5 地方台：按省份分组生成 Unicast/<省>/local.txt（不改动上游模板，只加新文件）
+    local_by_prov = {}   # 省分组 -> [(name, url)]
+    for name_norm, urls in pool.items():
+        for u in urls:
+            if u in alive:
+                g = group_of.get(u, "")
+                if CN_GROUP.match(g):
+                    local_by_prov.setdefault(g, []).append((name_norm, u))
+    local_total = 0
+    for g, items in local_by_prov.items():
+        py = PROV_PY[g]
+        out = [f"{g}地方台,#genre#"]
+        for name_norm, u in items:
+            out.append(f"{name_norm},{u}")
+        zip_files[f"Unicast/{py}/local.txt"] = "\n".join(out) + "\n"
+        local_total += len(items)
+    print(f"地方台：{len(local_by_prov)} 个省 {local_total} 条活口 -> Unicast/<省>/local.txt")
+
+    # 4. 聚合 m3u（保留原始分组；tv.m3u=全部，local.m3u=仅地方台）
+    def emit(name_norm, u, g):
+        return (f'#EXTINF:-1 tvg-name="{name_norm}" group-title="{g or "直播源"}",{name_norm}\n{u}')
+
     m3u = ["#EXTM3U"]
     seen = set()
-    for sub in ("Unicast",):
-        pass  # 聚合以 pool 为主，模板只负责分省
     for name_norm, urls in sorted(pool.items()):
         for u in urls:
             if u in alive and u not in seen:
                 seen.add(u)
-                m3u.append(f'#EXTINF:-1 tvg-name="{name_norm}" group-title="直播源",{name_norm}')
-                m3u.append(u)
+                m3u.append(emit(name_norm, u, group_of.get(u, "")))
     io.open(os.path.join(DIST, "tv.m3u"), "w", encoding="utf-8").write("\n".join(m3u) + "\n")
 
-    # 5. 打包 zip（Unicast/Multicast/version.txt 同构超级直播 iptv-pack.zip）
+    local_m3u = ["#EXTM3U"]
+    for g in local_by_prov:
+        for name_norm, u in local_by_prov[g]:
+            local_m3u.append(emit(name_norm, u, g))
+    io.open(os.path.join(DIST, "local.m3u"), "w", encoding="utf-8").write("\n".join(local_m3u) + "\n")
+
+    # 5. 打包 zip（Unicast/Multicast/local.txt/version.txt，同构超级直播 iptv-pack.zip）
     ver = time.strftime("%Y%m%d%H%M")
     zip_path = os.path.join(DIST, "iptv-pack.zip")
     with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as z:
-        for dirpath, _, files in os.walk(pack_root):
-            for fn in files:
-                full = os.path.join(dirpath, fn)
-                z.write(full, os.path.relpath(full, pack_root))
+        for arc, text in sorted(zip_files.items()):
+            z.writestr(arc, text)
         z.writestr("version.txt",
                    f"ver={ver}\nbuild={time.strftime('%Y-%m-%d %H:%M:%S')}\n"
-                   f"alive={len(alive)}\nfilled={filled}\n")
+                   f"alive={len(alive)}\nfilled={filled}\nlocal={local_total}\n")
     md5 = hashlib.md5(io.open(zip_path, "rb").read()).hexdigest()
 
     io.open(os.path.join(DIST, "version.txt"), "w", encoding="utf-8").write(
