@@ -1,11 +1,4 @@
-<<<<<<< HEAD
-ver=202612011754
-zip_md5=20ce9557eb54a18694da175cffa730ec
-channels=2145
-alive_urls=2917
-=======
-ver=202612010947
-zip_md5=7758bbbdc699eca74877a74b53349434
-channels=636
-alive_urls=621
->>>>>>> de48b46385a45cbfacb3d0b034dd1315d2f8b450
+ver=202612011000
+zip_md5=6ec49ad65bc7646079848b4981ef9b33
+channels=2152
+alive_urls=1033
