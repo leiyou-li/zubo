@@ -1,0 +1,58 @@
+name: 自动更新直播源
+
+on:
+  schedule:
+    - cron: '30 0 * * *'    # UTC 00:30 = 北京时间 08:30
+    - cron: '30 13 * * *'   # UTC 13:30 = 北京时间 21:30
+  workflow_dispatch:
+    inputs:
+      skip_probe:
+        description: '跳过探活，只做格式转换（快速出包）'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: iptv-pack
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 构建（抓源 → 填模板 → 探活 → 打包）
+        env:
+          SKIP_PROBE: ${{ github.event.inputs.skip_probe || 'false' }}
+        run: |
+          pip install -q requests
+          python build_pack.py
+
+      - name: 提交并推送
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dist/
+          if git diff --cached --quiet; then
+            echo "无变化，跳过提交"
+          else
+            git commit -m "auto: 更新直播源包 $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git pull --rebase --autostash origin "$(git rev-parse --abbrev-ref HEAD)" || true
+            git push
+          fi
+
+      - name: 清理旧运行记录（防 Actions 列表堆积）
+        uses: Mattraks/delete-workflow-runs@main
+        with:
+          token: ${{ github.token }}
+          repository: ${{ github.repository }}
+          retain_days: 2
+          keep_minimum_runs: 5
