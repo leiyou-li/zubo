@@ -1,0 +1,116 @@
+央视,#genre#
+CCTV1,http://101.35.240.114:88/live.php?id=CCTV1
+CCTV2,http://101.35.240.114:88/live.php?id=CCTV2
+CCTV3,http://101.35.240.114:88/live.php?id=CCTV3
+CCTV4,http://101.35.240.114:88/live.php?id=CCTV4
+CCTV4欧洲,
+CCTV4美洲,
+CCTV5,http://101.35.240.114:88/live.php?id=CCTV5
+CCTV5+,http://101.35.240.114:88/live.php?id=CCTV5p
+CCTV6,http://101.35.240.114:88/live.php?id=CCTV6
+CCTV7,http://101.35.240.114:88/live.php?id=CCTV7
+CCTV8,http://101.35.240.114:88/live.php?id=CCTV8
+CCTV9,http://101.35.240.114:88/live.php?id=CCTV9
+CCTV10,http://101.35.240.114:88/live.php?id=CCTV10
+CCTV11,http://101.35.240.114:88/live.php?id=CCTV11
+CCTV12,http://101.35.240.114:88/live.php?id=CCTV12
+CCTV13,http://101.35.240.114:88/live.php?id=CCTV13
+CCTV14,http://101.35.240.114:88/live.php?id=CCTV14
+CCTV15,http://101.35.240.114:88/live.php?id=CCTV15
+CCTV16,http://101.35.240.114:88/live.php?id=CCTV16
+CCTV17,http://101.35.240.114:88/live.php?id=CCTV17
+CCTVNews,
+CGTN,http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
+CGTN西语,https://0472.org/hls/cgtnx.m3u8
+CGTN法语,https://0472.org/hls/cgtnf.m3u8
+CGTN俄语,https://0472.org/hls/cgtne.m3u8
+CGTN阿语,https://0472.org/hls/cgtna.m3u8
+
+卫视,#genre#
+安徽卫视,http://101.35.240.114:88/live.php?id=安徽卫视
+北京卫视,http://101.35.240.114:88/live.php?id=北京卫视
+重庆卫视,http://101.35.240.114:88/live.php?id=重庆卫视
+东方卫视,http://101.35.240.114:88/live.php?id=东方卫视
+东南卫视,http://101.35.240.114:88/live.php?id=东南卫视
+甘肃卫视,http://101.35.240.114:88/live.php?id=甘肃卫视
+广东卫视,http://101.35.240.114:88/live.php?id=广东卫视
+广西卫视,rtmp://live.gxrb.com.cn/hls/a23
+贵州卫视,http://101.35.240.114:88/live.php?id=贵州卫视
+海南卫视,http://101.35.240.114:88/live.php?id=海南卫视
+河北卫视,http://101.35.240.114:88/live.php?id=河北卫视
+河南卫视,http://101.35.240.114:88/live.php?id=河南卫视
+黑龙江卫视,http://101.35.240.114:88/live.php?id=黑龙江卫视
+湖北卫视,http://101.35.240.114:88/live.php?id=湖北卫视
+湖南卫视,http://101.35.240.114:88/live.php?id=湖南卫视
+吉林卫视,http://101.35.240.114:88/live.php?id=吉林卫视
+江苏卫视,http://101.35.240.114:88/live.php?id=江苏卫视
+江西卫视,http://101.35.240.114:88/live.php?id=江西卫视
+
+辽宁卫视,http://101.35.240.114:88/live.php?id=辽宁卫视
+内蒙古卫视,http://101.35.240.114:88/live.php?id=内蒙古卫视
+宁夏卫视,http://cssbyd.imwork.net:8082/hls/45/index.m3u8
+青海卫视,http://101.35.240.114:88/live.php?id=青海卫视
+厦门卫视,http://183.11.239.36:808/hls/17/index.m3u8
+山东卫视,http://101.35.240.114:88/live.php?id=山东卫视
+山西卫视,http://101.35.240.114:88/live.php?id=山西卫视
+陕西卫视,http://101.35.240.114:88/live.php?id=陕西卫视
+深圳卫视,http://101.35.240.114:88/live.php?id=深圳卫视
+四川卫视,http://101.35.240.114:88/live.php?id=四川卫视
+天津卫视,http://101.35.240.114:88/live.php?id=天津卫视
+西藏卫视,http://101.35.240.114:88/live.php?id=西藏卫视
+新疆卫视,http://101.35.240.114:88/live.php?id=新疆卫视
+云南卫视,http://59.39.89.130:60901/tsfile/live/0125_18.m3u8?key=txiptv&playlive=1&authid=0
+浙江卫视,http://101.35.240.114:88/live.php?id=浙江卫视
+
+其它,#genre#
+CETV1,
+CETV2,
+CETV3,
+CETV4,
+贵州-2 公共频道,
+贵州-3 影视文艺频道,
+贵州-4 大众生活频道,
+贵州-5 法制频道,
+贵州-6 科教健康频道,
+贵州-7 经济频道,
+家有购物（高清）,
+CCTV-兵器科技,
+CCTV-世界地理,
+CCTV-风云音乐,
+武术,
+财富天下,
+IPTV法治,
+地理,
+军事,
+足球,
+贵州移动电视,
+少儿动画,
+卡酷动画,
+金鹰卡通,
+嘉佳卡通,
+热播剧场,
+经典电影,
+都市剧场,
+军旅剧场,
+古装剧场,
+喜剧影院,
+动作影院,
+家庭影院,
+音乐现场,
+武侠剧场,
+精选,
+国学,
+动画,
+早教,
+贵阳-1 新闻综合频道（高清）,
+贵阳-2 经济生活频道,
+贵阳-3 法制频道,
+贵阳-4 都市频道,
+贵阳-5 旅游生活频道,
+上海纪实（高清）,
+北京纪实（高清）,
+金鹰纪实 （高清）,
+六盘水-1,
+六盘水-2,
+IPTV5＋,
+VSPN全电竞,
