@@ -135,6 +135,8 @@ http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8
 https://yypull.cbg.cn/applive/wslive01/playlist.m3u8
 #EXTINF:-1 tvg-name="万荣综合" group-title="山西",万荣综合
 http://60.222.246.220:19433/hls1.m3u8
+#EXTINF:-1 tvg-name="上党区电视台" group-title="山西",上党区电视台
+http://zhibo.czmarathon.net/cdd/TVLive.m3u8?auth_key=1724143889-0-0-929d4ecd8b7700822ec202b14ebc6c3c
 #EXTINF:-1 tvg-name="上虞文化影院" group-title="浙江综合",上虞文化影院
 http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="上虞新商都" group-title="浙江",上虞新商都
@@ -161,6 +163,8 @@ http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/c02959d3f2b14d3abf0
 http://stream5.jlntv.cn/df/sd/live.m3u8
 #EXTINF:-1 tvg-name="东丰综合" group-title="大杂烩",东丰综合
 http://stream5.jlntv.cn/df/sd/live.m3u8?zjild
+#EXTINF:-1 tvg-name="东南卫视" group-title="卫视",东南卫视
+http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 #EXTINF:-1 tvg-name="东方购物" group-title="上海",东方购物
 http://ocj2.kksmg.com/ocj1/ocj1.m3u8
 #EXTINF:-1 tvg-name="东方购物" group-title="上海",东方购物
@@ -181,6 +185,8 @@ http://play.cec-tv.com.cn/channel/cec-tv3.m3u8
 http://play.cec-tv.com.cn/channel/cec-tv4.m3u8
 #EXTINF:-1 tvg-name="中国村庄" group-title="纪录片频道",中国村庄
 http://newcntv.qcloudcdn.com/asp/hls/4000/0303000a/3/default/93fc12dbf14241c18c23da104fbade23/4000.m3u8
+#EXTINF:-1 tvg-name="中央新影-中学生" group-title="央视源",中央新影-中学生
+http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
 #EXTINF:-1 tvg-name="临夏州文旅" group-title="甘肃",临夏州文旅
 https://play.kankanlive.com/live/1714099799400957.m3u8
 #EXTINF:-1 tvg-name="临夏州综合" group-title="甘肃",临夏州综合
@@ -193,10 +199,6 @@ http://stream8.jlntv.cn/linjiang/playlist.m3u8
 https://play.kankanlive.com/live/1700561021959920.m3u8
 #EXTINF:-1 tvg-name="丽水新闻综合" group-title="浙江",丽水新闻综合
 https://ali-xwl.cztv.com/live/lishuids.m3u8
-#EXTINF:-1 tvg-name="义乌公共文艺" group-title="浙江",义乌公共文艺
-https://44911.hlsplay.aodianyun.com/tv_radio_44911/tv_channel_3090.m3u8?auth_key=4830667771-0-0-4d788b80bdc1fa13522a2d10511a62d4&extra_key=2fk3HCWcAsUB_ZsuI_rrUP3hdTqEFaFPai_ZFKXo5njEPrgmFlIRA9tmB7xb-zLryaZ4y-4A5GYToA82EpN6NdveoFiv45QQP6qp6ZHI1kOJff_5KHtRvRocR3iFRzq6k1eIMRcEcYBzpX3_T595uQ9-UVygOh1Sd_dXnlNCAKoSeP5mtY226hlsTAI9rbgN
-#EXTINF:-1 tvg-name="义乌商贸" group-title="浙江",义乌商贸
-https://44911.hlsplay.aodianyun.com/tv_radio_44911/tv_channel_2133.m3u8?auth_key=4830674369-0-0-792c50b6dbb1f212177ee413838c9d34&extra_key=MhCFdbXNI70ZdkebtW5Way43jpzFEOtNAkun-0XCgWwdfGQyDYjGaLOvaQkG4p4ahsRmKWH3euwpK_-6AzTj-NsrVKt9WX6WKnoTmOLcKhXuM68iO_FXB63j8Avfm_P7SLv_nrzGAup7gYxtTu4IpKilWBeWfflJTVwXfos8VFTWL_xtZEURqWRFF3AtLaqe&ali_ffmpeg_version=mpengine
 #EXTINF:-1 tvg-name="之江纪录" group-title="浙江频道",之江纪录
 https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
 #EXTINF:-1 tvg-name="乌兰察布新闻综合" group-title="内蒙古",乌兰察布新闻综合
@@ -247,8 +249,6 @@ http://live.enai1.cn/playlist/702/9.m3u8
 http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/0eb0c51f46ed4171a9923dd6a9703c45/1200.m3u8
 #EXTINF:-1 tvg-name="从幼狮到狮王(下)" group-title="纪录片频道",从幼狮到狮王(下)
 http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/a7510a06ef494458a0f23a8a6b6918d3/1200.m3u8
-#EXTINF:-1 tvg-name="仪陇综合" group-title="四川",仪陇综合
-https://live.yilongnews.com/live/ylzhpd.m3u8?auth_key=1741134122-0-0-fbf8d764c05b0a2547234f0f9f64e4b6
 #EXTINF:-1 tvg-name="伊春综合" group-title="黑龙江",伊春综合
 https://liveplaysr.dbw.cn/lsdream/pkHc359/2000/live.m3u8
 #EXTINF:-1 tvg-name="伊春绿色林都" group-title="黑龙江",伊春绿色林都
@@ -269,6 +269,8 @@ http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?zzhed
 http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8
 #EXTINF:-1 tvg-name="余杭未来E" group-title="浙江综合",余杭未来E
 http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="余杭综合" group-title="浙江",余杭综合
+https://29371.hlsplay.aodianyun.com/lms_29371/slow_channel_master_seat_1445826801.m3u8?auth_key=3300411293-0-0-273f15e1d217965ba192be222ea38b2d&extra_key=V8uEmh_EXr1eVHhCsqQdCb2KQpy3kbF4Lfrf1S8rAZfBbea83rMZ6uqfZL74iDr9sfX_YL2E_25HrvU_mbtZh3ifdtd3R0IP_tWpoeTaMP3EUgp-m3whWwmoBhHzmq7QlJkExjuwjfwj_lLUpyUtp6oiMrocqaUoGIgnjsNh9WM
 #EXTINF:-1 tvg-name="余杭综合" group-title="浙江综合",余杭综合
 http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="信丰综合" group-title="江西",信丰综合
@@ -535,6 +537,8 @@ https://l.cztvcloud.com/channels/lantian/sxchannel10/1080p.m3u8
 http://vodcdn.video.taobao.com/oss/ali-video/371d75312720e701b5f3988d46cdf4ef/video.m3u8
 #EXTINF:-1 tvg-name="吉木萨尔综合" group-title="新疆",吉木萨尔综合
 http://218.31.201.189:9000/shiping1/prog_index.m3u8
+#EXTINF:-1 tvg-name="吉木萨尔综合" group-title="新疆",吉木萨尔综合
+http://218.31.201.189:9000/api/material/local/mnt/shiping1/prog_index.m3u8
 #EXTINF:-1 tvg-name="吉林卫视" group-title="卫视",吉林卫视
 http://61.136.172.236:9901/tsfile/live/0116_1.m3u8
 #EXTINF:-1 tvg-name="吉林市新闻综合" group-title="吉林",吉林市新闻综合
@@ -675,8 +679,6 @@ http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/f80446c8a43c4357af8
 http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/81f43884b4064750af230205752dbb63/1200.m3u8
 #EXTINF:-1 tvg-name="大象的秘密生活(下)" group-title="纪录片频道",大象的秘密生活(下)
 http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/43e021f3a6dc4b6089c71afe80552fae/1200.m3u8
-#EXTINF:-1 tvg-name="大足综合" group-title="重庆",大足综合
-https://yypull.cbg.cn/applive/dazulive01/playlist.m3u8
 #EXTINF:-1 tvg-name="天全新闻" group-title="四川",天全新闻
 https://m3u8channel-tq.yunxya.com/nmip-media/channellive/channel100634/playlist.m3u8
 #EXTINF:-1 tvg-name="天水文旅" group-title="甘肃",天水文旅
@@ -743,6 +745,8 @@ http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8
 https://qnwjgp6u.live.sxmty.com/live/hls/dbc13d75496d4203ae47dbefbc4ecec2/f6f863a0944346819c63bb413b5bd35c.m3u8
 #EXTINF:-1 tvg-name="安顺新闻" group-title="贵州",安顺新闻
 http://hplayer1.juyun.tv/camera/197226150.m3u8
+#EXTINF:-1 tvg-name="定襄综合" group-title="山西",定襄综合
+http://lbyzztfe.live.sxmty.com/live/hls/645ff4c60e0a49f0a203abbd73dd8be9/0720e665f10f48e98c9639f4f492fb4a-1.m3u8
 #EXTINF:-1 tvg-name="定西文旅生活" group-title="甘肃",定西文旅生活
 https://play.kankanlive.com/live/1745232082475287.m3u8
 #EXTINF:-1 tvg-name="定西综合" group-title="甘肃",定西综合
@@ -753,8 +757,6 @@ https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 #EXTINF:-1 tvg-name="宝兴综合" group-title="四川",宝兴综合
 https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8
-#EXTINF:-1 tvg-name="宝鸡新闻综合" group-title="陕西",宝鸡新闻综合
-http://zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226038/index.m3u8
 #EXTINF:-1 tvg-name="宣汉新闻综合" group-title="四川",宣汉新闻综合
 http://livexuanhan.chinamcache.com/live/push1.m3u8
 #EXTINF:-1 tvg-name="家有萌宝(五)" group-title="纪录片频道",家有萌宝(五)
@@ -851,14 +853,14 @@ http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8
 http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="平湖民生休闲" group-title="浙江综合",平湖民生休闲
 http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8?zzhed
-#EXTINF:-1 tvg-name="平遥新闻综合" group-title="山西",平遥新闻综合
-https://tntgjhjb.live.sxmty.com/live/hls/3a4585ac11ec4e1bb07b419101b370c3/baf63e2b313440c2a25d7859f9b73b05-1.m3u8
 #EXTINF:-1 tvg-name="平顺综合" group-title="山西",平顺综合
 http://player4.juyun.tv/tv/149466149.m3u8
 #EXTINF:-1 tvg-name="平鲁综合" group-title="山西",平鲁综合
 http://player4.juyun.tv/tv/167019161.m3u8
 #EXTINF:-1 tvg-name="广东少儿" group-title="少儿频道",广东少儿
 http://gmxw.7766.org:808/hls/175/index.m3u8
+#EXTINF:-1 tvg-name="广东珠江" group-title="广东",广东珠江
+https://gx.484947.xyz/PLTV/77777777/224/3221225717/index.m3u8?servicetype=1&IASHttpSessionId=RR778520250111113355399717&ispcode=1108
 #EXTINF:-1 tvg-name="广安文旅乡村" group-title="四川",广安文旅乡村
 http://live1.gatv.com.cn:85/live/GGPD.m3u8
 #EXTINF:-1 tvg-name="广安文旅乡村" group-title="四川",广安文旅乡村
@@ -881,6 +883,8 @@ https://play.kankanlive.com/live/1687654127961989.m3u8
 https://play.kankanlive.com/live/1704770893271981.m3u8
 #EXTINF:-1 tvg-name="庆阳综合" group-title="甘肃",庆阳综合
 https://play.kankanlive.com/live/1704762690210987.m3u8
+#EXTINF:-1 tvg-name="延庆电视台" group-title="北京",延庆电视台
+https://videoplaynew.yanqingrmzx.com/yq/ds.m3u8
 #EXTINF:-1 tvg-name="延边卫视" group-title="卫视源",延边卫视
 https://srs.iyb983.cn/video/CYS/index.m3u8
 #EXTINF:-1 tvg-name="延边卫视" group-title="卫视源",延边卫视
@@ -1021,6 +1025,8 @@ http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/1b750e952abb452c9f7
 http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/3f34548881664dd6afb01ccdcb677a5d/1200.m3u8
 #EXTINF:-1 tvg-name="春晚2025" group-title="历年春晚",春晚2025
 https://res.cctvnews.cctv.com/video/3005/record/cctv/merge1/133396667284143308839013005/8fbd6180bdef4da19f6155cf6b4652e1-4.m3u8
+#EXTINF:-1 tvg-name="春晚2026" group-title="历年春晚",春晚2026
+https://v.lzcdn28.com/20260217/8616_1de9f6e5/index.m3u8
 #EXTINF:-1 tvg-name="昭化综合" group-title="四川",昭化综合
 http://live.zhgbtv.cn:3100/hlsram/live0/index.m3u8
 #EXTINF:-1 tvg-name="昭通一套" group-title="云南",昭通一套
@@ -1031,6 +1037,8 @@ http://live.jinnews.com.cn/ggpd/sd/live.m3u8
 http://live.jinnews.com.cn/xwzh/sd/live.m3u8
 #EXTINF:-1 tvg-name="晋江电视台" group-title="福建",晋江电视台
 https://live.ijjnews.com/jjtv/sd/live.m3u8
+#EXTINF:-1 tvg-name="普格综合" group-title="四川",普格综合
+http://171.215.30.43:8086/0.m3u8
 #EXTINF:-1 tvg-name="景德镇综合" group-title="江西",景德镇综合
 https://play-sh.quklive.com/live/1784769813731138.m3u8
 #EXTINF:-1 tvg-name="曲靖一套" group-title="云南",曲靖一套
@@ -1053,6 +1061,8 @@ http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8
 https://play.htv-1.com/tv/htv1.m3u8
 #EXTINF:-1 tvg-name="杭州综合" group-title="浙江",杭州综合
 https://ali-xwl.cztv.com/live/hangzhouds.m3u8
+#EXTINF:-1 tvg-name="杭州综合" group-title="浙江",杭州综合
+https://l.cztvcloud.com/channels/lantian/sxchannel01/1080p.m3u8
 #EXTINF:-1 tvg-name="松原新闻综合" group-title="吉林",松原新闻综合
 http://stream2.jlntv.cn/sytv/sd/live.m3u8
 #EXTINF:-1 tvg-name="松潘新闻综合" group-title="四川",松潘新闻综合
@@ -1107,8 +1117,6 @@ https://hplayer1.juyun.tv/camera/140908134.m3u8
 https://hplayer1.juyun.tv/camera/140909190.m3u8
 #EXTINF:-1 tvg-name="榆树综合" group-title="吉林",榆树综合
 http://stream11.jlntv.cn/yushuds/sd/live.m3u8
-#EXTINF:-1 tvg-name="武义新闻综合" group-title="浙江",武义新闻综合
-http://play-sh13.quklive.com/live/1707437639053211.m3u8?auth_key=2039926222-0c20643324d74ab6bca329f2864d9615-0-ad7dc9def9f83b2cc7693a23f6d91251
 #EXTINF:-1 tvg-name="武义新闻综合" group-title="浙江综合",武义新闻综合
 http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="武汉新闻综合" group-title="湖北",武汉新闻综合
@@ -1293,14 +1301,10 @@ https://l.cztvcloud.com/channels/lantian/sxchannel03/1080p.m3u8
 http://play-qk.wzrb.com.cn/live/1728463192330572.m3u8?auth_key=2044351793-fa66d1d33e3d426ca3dccb94845595d7-0-4bc36ce83dfac0c77ddd501ffe397bcc
 #EXTINF:-1 tvg-name="湖北卫视" group-title="卫视",湖北卫视
 http://61.136.172.236:9901/tsfile/live/0132_1.m3u8
-#EXTINF:-1 tvg-name="湖州公共民生" group-title="浙江",湖州公共民生
-http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e
-#EXTINF:-1 tvg-name="湖州文化娱乐" group-title="浙江",湖州文化娱乐
-http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887
 #EXTINF:-1 tvg-name="湖州新闻综合" group-title="浙江",湖州新闻综合
 https://ali-xwl.cztv.com/live/huzhouds.m3u8
 #EXTINF:-1 tvg-name="湖州新闻综合" group-title="浙江",湖州新闻综合
-http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865
+https://l.cztvcloud.com/channels/lantian/sxchannel05/1080p.m3u8
 #EXTINF:-1 tvg-name="湿地之争豹与鳄鱼" group-title="纪录片频道",湿地之争豹与鳄鱼
 http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/1fe1e5df7c9d4b38a0a855e092a7b6c1/1200.m3u8
 #EXTINF:-1 tvg-name="湿地小萌兽" group-title="纪录片频道",湿地小萌兽
@@ -1399,6 +1403,8 @@ http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/1cbb873dc7474315b86
 http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/ef01d6b79fe74daf9bd63ff0469713d2/1200.m3u8
 #EXTINF:-1 tvg-name="玉山新闻综合" group-title="江西",玉山新闻综合
 https://play-a2.quklive.com/live/1744269699236128.m3u8
+#EXTINF:-1 tvg-name="玉林新闻综合" group-title="广西",玉林新闻综合
+http://51742.hlsplay.aodianyun.com/tv_radio_51742/tv_channel_3289.m3u8?auth_key=4846965841-0-0-9764667fa15da8675d9343a9d685e93b&extra_key=3G7phQNujucfjDfVZX7XtFsfMjeELWIZpjNRADdYpRWOUdAykIw7RkxbAmiF9U934MKf8LNlRPUVp9ooT4UEvKJQlaJrZuMqJnw-UvayII5G4kw7jFgAqhhjpD4DC7gyZEtynT7zMnF8xzE3J1g6soaagSkmkag_tsjqRTH1zeM
 #EXTINF:-1 tvg-name="玉门综合" group-title="甘肃",玉门综合
 http://live.yumentv.cn:30600/hls/_PfBKgfNR/playlist.m3u8
 #EXTINF:-1 tvg-name="王菲-容易受伤的女人(国语)" group-title="歌星金曲",王菲-容易受伤的女人(国语)
@@ -1693,6 +1699,8 @@ https://qnhi-hls.gzstv.com/livegztv-hi/CH02_hi.m3u8
 https://qnhi-hls.gzstv.com/livegztv-hi/CH01_hd.m3u8
 #EXTINF:-1 tvg-name="贵州大众生活" group-title="贵州",贵州大众生活
 https://qnhi-hls.gzstv.com/livegztv-hi/CH04_hi.m3u8
+#EXTINF:-1 tvg-name="贵州影视文艺" group-title="贵州",贵州影视文艺
+https://qnhi-hls.gzstv.com/livegztv-hi/CH03_hi.m3u8
 #EXTINF:-1 tvg-name="贵州法制" group-title="贵州",贵州法制
 https://qnhi-hls.gzstv.com/livegztv-hi/CH05_hi.m3u8
 #EXTINF:-1 tvg-name="贵州科教健康" group-title="贵州",贵州科教健康
@@ -1801,6 +1809,8 @@ https://live.nxw.org.cn/lsdream/h2mxgj4/1000/live.m3u8
 http://play1-qk.nmtv.cn/live/1735546299241021.m3u8
 #EXTINF:-1 tvg-name="鄂尔多斯蒙语综合" group-title="内蒙古",鄂尔多斯蒙语综合
 https://live.nxw.org.cn/lsdream/3lZr8dK/1000/live.m3u8
+#EXTINF:-1 tvg-name="酉阳新闻综合" group-title="重庆",酉阳新闻综合
+https://yypull.cbg.cn/applive/youytv01/playlist.m3u8
 #EXTINF:-1 tvg-name="酒泉文旅" group-title="甘肃",酒泉文旅
 https://play.kankanlive.com/live/1743389368540298.m3u8
 #EXTINF:-1 tvg-name="酒泉综合" group-title="甘肃",酒泉综合
@@ -1873,6 +1883,10 @@ http://play1-qk.nmtv.cn/live/1735546994821050.m3u8
 https://srs.beijihainews.com.cn/video/jinzhou2/index.m3u8
 #EXTINF:-1 tvg-name="锦州新闻综合" group-title="辽宁",锦州新闻综合
 https://srs.beijihainews.com.cn/video/jinzhou1/index.m3u8
+#EXTINF:-1 tvg-name="镇江教育民生" group-title="江苏",镇江教育民生
+http://zjtv-wshls.homecdn.com/live/2aa16.m3u8
+#EXTINF:-1 tvg-name="镇江新闻时政" group-title="江苏",镇江新闻时政
+http://zjtv-wshls.homecdn.com/live/2aa50.m3u8
 #EXTINF:-1 tvg-name="镇赉综合" group-title="吉林",镇赉综合
 http://stream6.jlntv.cn/zl/playlist.m3u8
 #EXTINF:-1 tvg-name="镜头里的真相1" group-title="纪录片频道",镜头里的真相1
@@ -1901,6 +1915,8 @@ https://p2hs.vzan.com/slowlive/798833473879633259/live.m3u8
 https://xhmm-new-live.media.xinhuamm.net/liveNoRecord/a42bf9ee9c224a44a393aafc33990c78_111ae5a842ff4b32ab277ed1d9e216c5.m3u8?auth_key=2017017629-3866c768f70a4b47a2352f7b746e7bc1-0-1470ba4cbd641cbe479da8838d3396da
 #EXTINF:-1 tvg-name="阜阳生活" group-title="安徽",阜阳生活
 http://41007.hlsplay.aodianyun.com/tv_radio_41007/tv_channel_2853.m3u8?auth_key=4835990486-0-0-dcdb6cc0aee871a664044ee7a3e83308&extra_key=jiEx28IYtuWJ1_w9kBTIOKIb4qAj8AdUpC907-3A-1heP_ZkcC9shKy2LFM4R9AiQLgQILrQJL1arILWCMAAizwLLRfZ5JckaokxNmuSv2KZs6SyYxsEki45eCNOFysmPiq_XKQRYYjgnOQiBte9knM20QVSjr7_kfGY0ZMQJoKWXhwFqOC7MaahYRl6X9Bv
+#EXTINF:-1 tvg-name="阳曲综合" group-title="山西",阳曲综合
+https://83awgyp5.live.sxmty.com/live/hls/6f6f4b36f9bd42628b718b595ba507ed/724b7e8907a8414d873eb2a2f69bfa18.m3u8
 #EXTINF:-1 tvg-name="阿拉善新闻综合" group-title="内蒙古",阿拉善新闻综合
 http://play1-qk.nmtv.cn/live/1735547046115053.m3u8
 #EXTINF:-1 tvg-name="陇南公共" group-title="甘肃",陇南公共
@@ -1969,8 +1985,6 @@ http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/953467196a854ed786f
 http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/b7af80d20f06401989879c44eaf865e8/1200.m3u8
 #EXTINF:-1 tvg-name="雄风再起" group-title="纪录片频道",雄风再起
 http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/b9176a8a35c94c37ade29708eed40190/1200.m3u8
-#EXTINF:-1 tvg-name="雅安文化生活" group-title="四川",雅安文化生活
-https://play.yunxya.com/channellive/whsh.m3u8
 #EXTINF:-1 tvg-name="雅安新闻综合" group-title="四川",雅安新闻综合
 https://play.yunxya.com/channellive/xinwen.m3u8
 #EXTINF:-1 tvg-name="雅安雨城" group-title="四川",雅安雨城
@@ -2029,16 +2043,16 @@ http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/2e64ec647a314b74b27
 http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
 #EXTINF:-1 tvg-name="韩国电影2" group-title="影视",韩国电影2
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=743
+#EXTINF:-1 tvg-name="韶关综合" group-title="广东",韶关综合
+https://live.sgmsw.cn/hls/lhx1FUeZg/playlist.m3u8
+#EXTINF:-1 tvg-name="项城新闻" group-title="河南",项城新闻
+https://play-hsbj.vzan.com/978354/446938712125478466/live.m3u8
 #EXTINF:-1 tvg-name="领养一只宠物狗" group-title="纪录片频道",领养一只宠物狗
 http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/ec7ccf71d6544387afbfc956f4c29ceb/1200.m3u8
 #EXTINF:-1 tvg-name="飞碟之谜" group-title="纪录片频道",飞碟之谜
 http://newcntv.qcloudcdn.com/asp/hls/2000/0303000a/3/default/f0a47e155d32450daa1d36a04fd7d262/2000.m3u8
 #EXTINF:-1 tvg-name="飞碟之谜2" group-title="纪录片频道",飞碟之谜2
 https://hls.cntv.lxdns.com/asp/hls/2000/0303000a/3/default/f0a47e155d32450daa1d36a04fd7d262/2000.m3u8
-#EXTINF:-1 tvg-name="马鞍山科教生活" group-title="安徽",马鞍山科教生活
-https://live.masbcx.cn/fe60c7f6a746404590186208394ceb43/935bce782af148c18a8048eabb0d7afa.m3u8?auth_key=2334657804-859d6a4ae6094480b20ff635612cd14d-0-8151ea4280c5f6a71fad438456ffa6df
-#EXTINF:-1 tvg-name="马鞍山综合" group-title="安徽",马鞍山综合
-https://live.masbcx.cn/37da93f77452420d8990a9e91d865b81/94a165a5a7104676b7c68e39b4917d20.m3u8?auth_key=2334657789-9dd6b0079eb842f3a29bba1254dfedc3-0-2175f4b991c6e69d890d998237654a14
 #EXTINF:-1 tvg-name="驻马店公共" group-title="河南",驻马店公共
 https://p2hs.vzan.com/slowlive/692736859757132846/live.m3u8
 #EXTINF:-1 tvg-name="驻马店新闻综合" group-title="河南",驻马店新闻综合
