@@ -1,4 +1,4 @@
-ver=202612161156
-zip_md5=75246db17fa8a63e75e1fef50c703f9b
+ver=202612162154
+zip_md5=44b1cb5b8de96958d71868d6bf566c90
 channels=2149
-alive_urls=1038
+alive_urls=1039
